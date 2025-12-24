@@ -1,0 +1,11 @@
+Category,Chinese Name,English Name,Typical Auscultation Site,Phase of Respiration,SNOMED CT Code
+正常,氣管呼吸音,Tracheal breath sounds,氣管（trachea）,雙相（both）,251020007
+正常,支氣管呼吸音,Bronchial breath sounds,胸骨上窩、肩胛間區上部（suprasternal notch, upper interscapular area）,雙相（both）—呼氣較長,251020006
+正常,支氣管肺泡呼吸音,Bronchovesicular breath sounds,第1–2肋間前胸、肩胛間區（1st–2nd intercostal spaces anteriorly, interscapular area）,雙相（both）—吸氣與呼氣相近,251020005
+正常,肺泡呼吸音,Vesicular breath sounds,全肺野（lung fields），尤以肺底明顯,吸氣期（inspiratory）,251020004
+異常,乾囉音,Wheezes,全肺野（diffuse）或局部（localized）,呼氣期（expiratory）為主,56218003
+異常,喘鳴,Stridor,頸部氣管（cervical trachea）,吸氣期（inspiratory）,44977000
+異常,細濕囉音,Fine crackles（rales）,肺底（lung bases），尤其吸氣末,吸氣期（inspiratory）,251020003
+異常,粗濕囉音,Coarse crackles（rales）,大氣道區域（central airways）,吸氣早期,251020002
+異常,鼾音,Rhonchi,大氣道（large airways），如胸骨兩側,呼氣期或吸氣期（both）,251020001
+異常,胸膜摩擦音,Pleural friction rub,側胸壁（lateral chest wall），靠近腋下,雙相（both）—與呼吸同步,26988000
